@@ -2,8 +2,6 @@
 
 How well do work hours, recovery (sleep, physical activity), access to mental-health support and work context predict an employee's burnout-risk category, and how much does self-reported stress add? This project answers that with ordinal and tree-based models. First, though, it asks a question most analyses skip: **where did the label come from?**
 
-**Author:** Romaisa Nadeem · *Originally developed for a graduate course in business analytics.*
-
 **Tools:** Python · pandas · scikit-learn · statsmodels · SciPy · matplotlib · seaborn
 
 ![Label audit](images/label_audit.png)
@@ -93,7 +91,3 @@ All randomness is fixed (`random_state=42`).
 ## Data
 
 [Mental Health & Productivity 2026](https://www.kaggle.com/datasets/shadab80k/mental-health-productivity-2026) by shadab80k on Kaggle, included in `data/` with credit to the original publisher: 1,500 employee records, 13 variables, 10 countries and 6 industries. The publisher doesn't document how the data was collected or how the burnout label was assigned. Section 2.4 of the notebook investigates this.
-
-## Author
-
-Romaisa Nadeem
